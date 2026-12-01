@@ -132,6 +132,65 @@
 </Row>
 <Row>
 <Cell>
+<Data ss:Type="String">2026-12-01 04:00:00</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">26.1</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">26.16</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">26.03</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.9</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.9</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0.39</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0.39</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">88.1</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">88.32</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">88</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6414</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">2</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">2</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">2</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+</Row>
+<Row>
+<Cell>
 <Data ss:Type="String">2026-12-01 03:00:00</Data>
 </Cell>
 <Cell>
@@ -2889,65 +2948,6 @@
 </Cell>
 <Cell>
 <Data ss:Type="Number">6420</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">2</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">3</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">1</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-</Row>
-<Row>
-<Cell>
-<Data ss:Type="String">2026-11-29 04:00:00</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">20.26</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">20.93</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">19.85</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">17.2</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">15.9</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0.39</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0.24</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">83.31</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">89.28</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">74.63</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">6422</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">2</Data>
