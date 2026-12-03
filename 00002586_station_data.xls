@@ -150,7 +150,7 @@
 <Data ss:Type="Number">16.9</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">30</Data>
+<Data ss:Type="Number">32</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
@@ -159,7 +159,7 @@
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">99.99</Data>
+<Data ss:Type="Number">99.98</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">100</Data>
@@ -171,10 +171,10 @@
 <Data ss:Type="Number">0.8</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">4457</Data>
+<Data ss:Type="Number">3273</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6519</Data>
+<Data ss:Type="Number">6511</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
