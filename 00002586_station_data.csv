@@ -1,5 +1,5 @@
 ﻿Fecha / Hora,Temperatura del aire HC [°C] - promedio,Temperatura del aire HC [°C] - máx,Temperatura del aire HC [°C] - mín,Punto de Rocío [°C] - promedio,Punto de Rocío [°C] - mín,Radiación solar [W/m2] - promedio,DPV [kPa] - promedio,DPV [kPa] - mín,Humedad relativa HC [%] - promedio,Humedad relativa HC [%] - máx,Humedad relativa HC [%] - mín,Precipitación [mm] - sum,Panel solar [mV] - última,Batería [mV] - última,DeltaT [°C] - promedio,DeltaT [°C] - máx,DeltaT [°C] - mín,Duración del sol [mín] - tiempo
-2026-12-07 17:00:00,38.46,38.54,38.33,14.5,14.1,637,5.12,5.05,24.46,25.03,23.6,0,5689,6491,16,16,16,15
+2026-12-07 17:00:00,38.44,38.54,38.33,14.5,14.1,578,5.12,5.05,24.48,25.03,23.6,0,4984,6477,16,16,16,30
 2026-12-07 16:00:00,38.36,39.28,37.96,14.9,14.5,748,5.04,4.9,25.22,25.98,24.0,0,6360,6494,16,16,15,60
 2026-12-07 15:00:00,38.15,39.33,36.73,15.2,14.4,954,4.95,4.36,25.97,29.41,23.77,0,6724,6539,15,16,14,60
 2026-12-07 14:00:00,37.59,38.21,37.15,15.7,15.1,1078,4.68,4.49,27.65,29.03,26.28,0,6767,6565,15,15,14,60
