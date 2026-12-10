@@ -132,6 +132,65 @@
 </Row>
 <Row>
 <Cell>
+<Data ss:Type="String">2026-12-10 16:00:00</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.76</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.87</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.61</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.7</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">23.6</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">56</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">99.96</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">99.96</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">99.96</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">8.4</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">5123</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6477</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+</Row>
+<Row>
+<Cell>
 <Data ss:Type="String">2026-12-10 15:00:00</Data>
 </Cell>
 <Cell>
@@ -2898,65 +2957,6 @@
 </Cell>
 <Cell>
 <Data ss:Type="Number">9</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">60</Data>
-</Cell>
-</Row>
-<Row>
-<Cell>
-<Data ss:Type="String">2026-12-08 16:00:00</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">30.96</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">31.57</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">30.58</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">17.5</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">15.9</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">251</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">2.47</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">2.3</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">44.8</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">48.02</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">41.2</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">6135</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">6536</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">9</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">10</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">8</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">60</Data>
