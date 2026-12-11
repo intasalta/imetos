@@ -142,19 +142,19 @@
 <Data ss:Type="String">2026-12-11 20:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">21.43</Data>
+<Data ss:Type="Number">21.39</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">21.6</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">21.33</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">21.4</Data>
+<Data ss:Type="Number">21.3</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">21.3</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">21.2</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
