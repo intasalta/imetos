@@ -142,16 +142,16 @@
 <Data ss:Type="String">2026-12-20 22:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">29.77</Data>
+<Data ss:Type="Number">29.72</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">29.8</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">29.73</Data>
+<Data ss:Type="Number">29.55</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">24.5</Data>
+<Data ss:Type="Number">24.6</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">24.5</Data>
@@ -160,16 +160,16 @@
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">1.09</Data>
+<Data ss:Type="Number">1.06</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">1.07</Data>
+<Data ss:Type="Number">0.96</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">73.86</Data>
+<Data ss:Type="Number">74.47</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">74.2</Data>
+<Data ss:Type="Number">76.6</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">73.45</Data>
@@ -184,7 +184,7 @@
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6422</Data>
+<Data ss:Type="Number">6428</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">4</Data>
@@ -193,7 +193,7 @@
 <Data ss:Type="Number">4</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">4</Data>
+<Data ss:Type="Number">3</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
