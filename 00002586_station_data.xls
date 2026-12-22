@@ -132,6 +132,65 @@
 </Row>
 <Row>
 <Cell>
+<Data ss:Type="String">2026-12-22 20:00:00</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">39.37</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">39.72</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">38.89</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">17.1</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">17</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">8</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">5.17</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">4.97</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">27.44</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">28.41</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">26.75</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">694</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6411</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">15</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">16</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">15</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+</Row>
+<Row>
+<Cell>
 <Data ss:Type="String">2026-12-22 19:00:00</Data>
 </Cell>
 <Cell>
@@ -2898,65 +2957,6 @@
 </Cell>
 <Cell>
 <Data ss:Type="Number">3</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-</Row>
-<Row>
-<Cell>
-<Data ss:Type="String">2026-12-20 20:00:00</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">31.48</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">32.21</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">30.27</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">23.8</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">23.3</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">1.66</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">1.27</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">64.1</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">70.49</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">59.57</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">6425</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">5</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">6</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">4</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
