@@ -110,46 +110,93 @@
 </Row>
 <Row>
 <Cell>
-<Data ss:Type="String">2026-12-23 11:00:00</Data>
+<Data ss:Type="String">2026-12-23 12:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">38.1</Data>
+<Data ss:Type="Number">39.26</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">38.85</Data>
+<Data ss:Type="Number">39.38</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">37.27</Data>
+<Data ss:Type="Number">39.07</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">19.8</Data>
+<Data ss:Type="Number">19.7</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">19.6</Data>
+<Data ss:Type="Number">19.5</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">930</Data>
+<Data ss:Type="Number">1086</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">35.42</Data>
+<Data ss:Type="Number">33.28</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">37.33</Data>
+<Data ss:Type="Number">33.89</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">33.81</Data>
+<Data ss:Type="Number">32.94</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">5.6</Data>
+<Data ss:Type="Number">6.2</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">5.8</Data>
+<Data ss:Type="Number">6.4</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">6004</Data>
+</Cell>
+<Cell>
+<Data ss:Type="String"></Data>
+</Cell>
+</Row>
+<Row>
+<Cell>
+<Data ss:Type="String">2026-12-23 11:00:00</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">38.53</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">39.99</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">37.27</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">19.9</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">19.6</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">979</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">34.64</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">37.33</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">32.48</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">5.7</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6.2</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">5996</Data>
 </Cell>
 <Cell>
 <Data ss:Type="String"></Data>
