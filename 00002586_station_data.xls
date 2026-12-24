@@ -142,34 +142,34 @@
 <Data ss:Type="String">2026-12-24 17:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">41.14</Data>
+<Data ss:Type="Number">41</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">41.33</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">40.8</Data>
+<Data ss:Type="Number">40.49</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">19.5</Data>
+<Data ss:Type="Number">19.6</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">19.2</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">319</Data>
+<Data ss:Type="Number">259</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">5.55</Data>
+<Data ss:Type="Number">5.48</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">5.37</Data>
+<Data ss:Type="Number">5.23</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">29.06</Data>
+<Data ss:Type="Number">29.45</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">30.2</Data>
+<Data ss:Type="Number">30.79</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">28.24</Data>
@@ -181,10 +181,10 @@
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6604</Data>
+<Data ss:Type="Number">6235</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6468</Data>
+<Data ss:Type="Number">6454</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">15</Data>
@@ -196,7 +196,7 @@
 <Data ss:Type="Number">15</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">15</Data>
+<Data ss:Type="Number">30</Data>
 </Cell>
 </Row>
 <Row>
