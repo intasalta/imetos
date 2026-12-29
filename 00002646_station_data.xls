@@ -110,43 +110,90 @@
 </Row>
 <Row>
 <Cell>
-<Data ss:Type="String">2026-12-29 15:00:00</Data>
+<Data ss:Type="String">2026-12-29 16:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">38.22</Data>
+<Data ss:Type="Number">37.93</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">38.84</Data>
+<Data ss:Type="Number">38.73</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">37.53</Data>
+<Data ss:Type="Number">37.01</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">17.5</Data>
+<Data ss:Type="Number">19.1</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">17.5</Data>
+<Data ss:Type="Number">18.5</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">1106</Data>
+<Data ss:Type="Number">518</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">30.37</Data>
+<Data ss:Type="Number">34.3</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">31.73</Data>
+<Data ss:Type="Number">36.29</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">29.13</Data>
+<Data ss:Type="Number">31.91</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">3.3</Data>
+<Data ss:Type="Number">6.1</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">4.3</Data>
+<Data ss:Type="Number">6.4</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6024</Data>
+</Cell>
+<Cell>
+<Data ss:Type="String"></Data>
+</Cell>
+</Row>
+<Row>
+<Cell>
+<Data ss:Type="String">2026-12-29 15:00:00</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">38.8</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">39.53</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">37.53</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">17.6</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">17.1</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">1087</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">29.75</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">33.25</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">28.35</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">0</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">4.8</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">6034</Data>
