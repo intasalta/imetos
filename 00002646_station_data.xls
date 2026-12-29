@@ -2361,53 +2361,6 @@
 <Data ss:Type="Number">6004</Data>
 </Cell>
 <Cell>
-<Data ss:Type="String"></Data>
-</Cell>
-</Row>
-<Row>
-<Cell>
-<Data ss:Type="String">2026-12-27 13:00:00</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">28.05</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">28.45</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">27.71</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">8.2</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">3.4</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">353</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">29.78</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">38.44</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">21.88</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">2</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">2.9</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">5986</Data>
-</Cell>
-<Cell>
 <Data ss:Type="Number">5</Data>
 </Cell>
 </Row>
