@@ -61,10 +61,10 @@
 <Data ss:Type="String">Precipitación [mm]</Data>
 </Cell>
 <Cell>
-<Data ss:Type="String">Contador de agua 1dL - diferencial [L]</Data>
+<Data ss:Type="String">Contador de agua 1L - diferencial [L]</Data>
 </Cell>
 <Cell>
-<Data ss:Type="String">Contador de agua 1L - diferencial [L]</Data>
+<Data ss:Type="String">Contador de agua 1dL - diferencial [L]</Data>
 </Cell>
 <Cell>
 <Data ss:Type="String">Panel solar [mV]</Data>
@@ -149,7 +149,7 @@
 <Data ss:Type="String">2027-01-01 14:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">32.49</Data>
+<Data ss:Type="Number">32.47</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">33.19</Data>
@@ -158,13 +158,13 @@
 <Data ss:Type="Number">31.88</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">16.7</Data>
+<Data ss:Type="Number">16.6</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">16.4</Data>
+<Data ss:Type="Number">16.3</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">332</Data>
+<Data ss:Type="Number">724</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">2.98</Data>
@@ -173,7 +173,7 @@
 <Data ss:Type="Number">2.85</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">38.99</Data>
+<Data ss:Type="Number">38.82</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">39.63</Data>
@@ -185,16 +185,16 @@
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">0</Data>
-</Cell>
-<Cell>
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6772</Data>
+<Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6556</Data>
+<Data ss:Type="Number">6758</Data>
+</Cell>
+<Cell>
+<Data ss:Type="Number">6542</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">10</Data>
@@ -206,7 +206,7 @@
 <Data ss:Type="Number">10</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">10</Data>
+<Data ss:Type="Number">25</Data>
 </Cell>
 </Row>
 <Row>
@@ -250,10 +250,10 @@
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">0</Data>
+<Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="String"></Data>
+<Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">6758</Data>
@@ -315,10 +315,10 @@
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="String"></Data>
+<Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">0</Data>
+<Data ss:Type="String"></Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">6657</Data>
