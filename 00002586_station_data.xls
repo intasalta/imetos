@@ -61,10 +61,10 @@
 <Data ss:Type="String">Precipitación [mm]</Data>
 </Cell>
 <Cell>
-<Data ss:Type="String">Contador de agua 1L - diferencial [L]</Data>
+<Data ss:Type="String">Contador de agua 1dL - diferencial [L]</Data>
 </Cell>
 <Cell>
-<Data ss:Type="String">Contador de agua 1dL - diferencial [L]</Data>
+<Data ss:Type="String">Contador de agua 1L - diferencial [L]</Data>
 </Cell>
 <Cell>
 <Data ss:Type="String">Panel solar [mV]</Data>
@@ -149,37 +149,37 @@
 <Data ss:Type="String">2027-01-01 12:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">30.49</Data>
+<Data ss:Type="Number">30.91</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">30.8</Data>
+<Data ss:Type="Number">32.19</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">30.15</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">17.8</Data>
+<Data ss:Type="Number">17.4</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">17.7</Data>
+<Data ss:Type="Number">16.8</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">1071</Data>
+<Data ss:Type="Number">1076</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">2.31</Data>
+<Data ss:Type="Number">2.47</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">2.24</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">46.78</Data>
+<Data ss:Type="Number">44.67</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">47.51</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">45.89</Data>
+<Data ss:Type="Number">41.6</Data>
 </Cell>
 <Cell>
 <Data ss:Type="String"></Data>
@@ -188,25 +188,25 @@
 <Data ss:Type="String"></Data>
 </Cell>
 <Cell>
-<Data ss:Type="String"></Data>
+<Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6671</Data>
+<Data ss:Type="Number">6633</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6494</Data>
-</Cell>
-<Cell>
-<Data ss:Type="Number">8</Data>
+<Data ss:Type="Number">6459</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">9</Data>
 </Cell>
 <Cell>
+<Data ss:Type="Number">10</Data>
+</Cell>
+<Cell>
 <Data ss:Type="Number">8</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">15</Data>
+<Data ss:Type="Number">45</Data>
 </Cell>
 </Row>
 <Row>
