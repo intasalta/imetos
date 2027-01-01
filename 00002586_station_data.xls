@@ -135,16 +135,16 @@
 <Data ss:Type="String">2027-01-01 06:00:00</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">22.35</Data>
+<Data ss:Type="Number">22.38</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">22.4</Data>
+<Data ss:Type="Number">22.48</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">22.32</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">20.1</Data>
+<Data ss:Type="Number">20.2</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">20</Data>
@@ -153,13 +153,13 @@
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">0.32</Data>
+<Data ss:Type="Number">0.31</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">0.29</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">87.77</Data>
+<Data ss:Type="Number">88.05</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">89.24</Data>
@@ -171,13 +171,13 @@
 <Data ss:Type="Number">0</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">0</Data>
+<Data ss:Type="Number">1270</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">6377</Data>
+<Data ss:Type="Number">6385</Data>
 </Cell>
 <Cell>
-<Data ss:Type="Number">2</Data>
+<Data ss:Type="Number">1</Data>
 </Cell>
 <Cell>
 <Data ss:Type="Number">2</Data>
