@@ -1,5 +1,5 @@
 ﻿Fecha / Hora,Temperatura del aire HC [°C] - promedio,Temperatura del aire HC [°C] - máx,Temperatura del aire HC [°C] - mín,Punto de Rocío [°C] - promedio,Punto de Rocío [°C] - mín,Radiación solar [W/m2] - promedio,DPV [kPa] - promedio,DPV [kPa] - mín,Humedad relativa HC [%] - promedio,Humedad relativa HC [%] - máx,Humedad relativa HC [%] - mín,Precipitación [mm] - sum,Contador de agua 1dL - diferencial [L] - sum,Contador de agua 1L - diferencial [L] - sum,Panel solar [mV] - última,Batería [mV] - última,DeltaT [°C] - promedio,DeltaT [°C] - máx,DeltaT [°C] - mín,Duración del sol [mín] - tiempo
-2027-01-02 07:00:00,23.9,24.53,23.62,20.6,20.0,36,0.51,0.38,82.51,86.84,76.32,,0.0,,4169,6385,2,3,2,0
+2027-01-02 07:00:00,24.12,24.92,23.62,20.5,20.0,59,0.57,0.38,80.82,86.84,75.21,,0.0,,5406,6402,2,3,2,5
 2027-01-02 06:00:00,23.9,24.28,23.62,20.0,19.4,0,0.61,0.47,79.23,83.73,74.56,,0.0,,1164,6383,3,3,2,0
 2027-01-02 05:00:00,24.55,24.98,24.02,19.4,18.8,0,0.81,0.7,73.47,76.52,68.81,,0.0,,0,6383,3,4,3,0
 2027-01-02 04:00:00,25.25,25.42,25.0,19.0,18.8,0,1.0,0.92,68.65,70.77,67.27,,0.0,,0,6383,4,4,4,0
